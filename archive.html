@@ -30,24 +30,27 @@
 <li>지자체 및 관련 기관과 협조하여 유물을 수집하고 데이터베이스를 구축합니다.</li>
 <li>지역·권역을 초월한 역사문화 소재의 관련성을 검토할 수 있도록 자료를 정리합니다.</li>
 </ul>
-<p class="notice" style="margin-top:24px">자료 DB는 준비 중입니다. 공개 범위와 열람 방식이 정해지면 이 자리에 검색 화면 또는 바로가기를 연결합니다. <span class="ph">(공개 여부·주소 확정 필요)</span></p>
+<div id="db-list" style="margin-top:28px"></div>
 </div></section><section class="block"><div class="wrap">
-<div class="sec-head"><span class="num">Ⅲ</span><h2>간행물<small>Publications</small></h2></div>
-<table class="list"><thead><tr><th style="width:70px">번호</th><th>제목</th><th style="width:140px">구분</th><th style="width:100px">발행</th></tr></thead>
-<tbody><tr><td colspan="4" class="empty">등록된 간행물이 없습니다. (<span class="ph">보고서·자료집·논문 목록 입력</span>)</td></tr></tbody></table>
+<div class="sec-head"><span class="num">Ⅲ</span><h2>자료집·간행물<small>Publications</small></h2></div>
+<div class="chips" id="pub-filter"></div>
+<input class="search" id="pub-search" type="search" placeholder="제목으로 검색" aria-label="간행물 검색">
+<div id="pub-list"></div>
 </div></section>
 </main>
 <footer class="site-footer">
   <div class="wrap">
     <div>
       <p class="f-name">한국지역사연구소</p>
-      <p><span class="ph">대전광역시 ○○구 ○○로 ○○ (충남대학교 인근)</span></p>
-      <p>전화 <span class="ph">042-000-0000</span> · 이메일 <span class="ph">info@example.kr</span></p>
+      <p><span class="ph">충청남도 논산시 ○○로 ○○</span></p>
+      <p>전화 <span class="ph">041-000-0000</span> · 이메일 <span class="ph">info@example.kr</span></p>
     </div>
     <nav aria-label="하단 메뉴"><a href="about.html">연구소 소개</a><a href="organization.html">연구소 조직</a><a href="projects.html">추진사업</a><a href="archive.html">자료실·DB·간행물</a><a href="news.html">소식·연락처</a></nav>
     <p class="copy">© 2026 한국지역사연구소. All rights reserved.</p>
   </div>
 </footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
 <script src="main.js"></script>
 </body>
 </html>
